@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Nayan Borse | Designer Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --bg: #f4f6f8;
+  --text: #1e1e2f;
+  --accent: #007bff;
+  --card: #ffffff;
+}
+
+
+
+
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1d3557, #457b9d);
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 600;
+    }
+
+    .hero p.lead {
+      font-size: 1.1rem;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 40px;
+      text-align: center;
+      color: var(--accent);
+    }
+
+.profile-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.responsive-img {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.4);
+  transition: all 0.4s ease;
+  animation: float 4s ease-in-out infinite;
+}
+
+.responsive-img:hover {
+  box-shadow: 0 0 25px rgba(0, 255, 204, 0.8), 0 0 40px rgba(0, 255, 204, 0.6);
+  transform: scale(1.05);
+}
+
+@keyframes float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+    .card {
+      border: none;
+      border-radius: 20px;
+      box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+      padding: 20px;
+      background: var(--card);
+      color: var(--text);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      transition: transform 0.3s ease;
+    }
+
+    footer {
+      background: #1f1f1f;
+      color: white;
+      padding: 25px 0;
+      text-align: center;
+    }
+
+    .btn {
+      margin: 5px;
+    }
+
+    .btn-outline-light,
+    .btn-light {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-outline-light:hover,
+    .btn-light:hover {
+      background-color: var(--accent);
+      color: black;
+    }
+
+    .typed-text {
+      font-weight: bold;
+      color: var(--accent);
+    }
+
+    .photo-container img {
+      max-width: 250px;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .section-title {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Hi, I'm Nayan Borse</h1>
+      <h3><span class="typed-text"></span><span class="cursor">|</span></h3>
+      <p class="lead">BE Graduate| Web Developer | Problem Solver | Python Developer</p>
+      <div class="mt-3">
+        <a href="mailto:borsenayan5@gmail.com" class="btn btn-outline-light">📧 Email Me</a>
+        <a href="https://www.linkedin.com/in/nayan-borse-6a4b072b7" target="_blank" class="btn btn-light">🔗 LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+ <div class="profile-image">
+  <img src="C:\Users\borse\Downloads\ChatGPT Image Jul 25, 2026, 11_46_40 PM.png" alt="Profile Photo of Nayan Borse" class="responsive-img" />
+</div>
+  <!-- About -->
+  <section class="py-5 container">
+    <h2 class="section-title">About Me</h2>
+    <p class="text-center">
+   <p> Hi,I'm Nayan Borse, a Computer Engineering graduate from Loknete Gopinathji Munde Institute of Engineering Education and Research, Nashik, affiliated with Savitribai Phule Pune University. I specialize in building responsive, user-friendly web and mobile applications, with hands-on experience across React.js, Python, JavaScript, HTML/CSS, Bootstrap, and Firebase, alongside Android development using Java and XML.</p>
+
+
+<p>I enjoy turning ideas into functional products — from AgriSaarthi, a multilingual Android application designed to digitally empower farmers with secure authentication, role-based access, and integrated Firebase services, to responsive websites built with clean, modern layouts using Flexbox and Grid.</p>
+
+<p>I'm currently seeking opportunities as a Software Developer, Android Developer, Frontend Developer, or Full Stack Developer, where I can apply my technical skills and continue growing as an engineer. I'm a quick learner, a strong collaborator, and someone who genuinely enjoys solving problems through code.</p>
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3"><div class="card">Programming Languages<br><strong>C,Python</strong></div></div>
+        <div class="col-6 col-md-3"><div class="card"> Web Technologies<br><strong> HTML5, CSS3, Bootstrap, JavaScript, React.js</strong></div></div>
+        <div class="col-6 col-md-3"><div class="card">Concepts<br><strong>OOP, DBMS, Data Structures & Algorithms (Basic), SDLC</strong></div></div>
+        <div class="col-6 col-md-3"><div class="card">Database<br><strong>SQL, Firebase Realtime Database, Firebase Storage</strong></div></div>
+        <div class="col-6 col-md-3"style= "margin-right:40px;"><div class="card">Tools<br><strong>Android Studio, VS Code, Git, GitHub</strong></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internship -->
+  <section class="py-5 container">
+    <h2 class="section-title">Internship Experience</h2>
+    <div class="card">
+      <h5>Frontend Developer Intern</h5>
+      <p><strong>Manasvi Tech Solution, Nashik </strong></p>
+      <ul>
+        <li>Developed clean, mobile-first interfaces using HTML, CSS, JavaScript, and Bootstrap.</li>
+        <li>Enhanced user experiences through collaboration with UI/UX teams.</li>
+        <li>Maintained clean code via Git and peer reviews.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="row g-4">
+     <div class="col-md-6">
+          <div class="card">
+            <h5>AgriSaarthi– Intelligent Agriculture Helper (Java, XML, Firebase</h5>
+            <p> Developed a multilingual Android application to digitally support farmers through a single platform.</p>
+            <ul>
+              <li> Implemented secure user authentication with role-based access and four dedicated admin panels.</li>
+              <li> Built modules for selling agricultural products, renting farming equipment, hiring agricultural labourers, and viewing government
+               schemes.</li>
+              <li> Integrated Firebase Authentication, Realtime Database, and Storage for secure data management and image uploads.</li>
+             <li> Added product search, CRUD operations, FAQ section, and responsive UI using Java and XML in Android Studio.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card">
+            <h5>Traveling Website</h5>
+            <p>Created a responsive travel platform showcasing packages using HTML, CSS, and JavaScript.</p>
+            <ul>
+              <li>Implemented sliders and clean navigation design.</li>
+              <li>Fully responsive and accessible across devices.</li>
+              <li>Focused on visual engagement and UX.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card">
+            <h5>Personal Portfolio</h5>
+            <p>Designed and developed a modern portfolio to highlight projects and skills.</p>
+            <ul>
+              <li>Used Flexbox and Grid for structure.</li>
+              <li>Contact form and social integration included.</li>
+              <li>Custom styling and animations via Bootstrap.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ <!-- Education -->
+  <section class="py-5 container">
+    <h2 class="section-title">Education</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Bachelor of Engineering (Computer Engineering), 2022–2026</strong> — CGPA: 7.03 / 10.0, Savitribai Phule Pune University</li>
+        <li><strong>HSC (2022):</strong> 75.00%</li>
+        <li><strong>SSC (2020):</strong> 81.20%</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects by Tech -->
+  <section class="py-5 container">
+    <h2 class="section-title">Projects by Tech</h2>
+    <div class="text-center mb-4">
+      <button class="btn btn-outline-primary" onclick="filterProjects('all')">All</button>
+      <button class="btn btn-outline-success" onclick="filterProjects('android')">Android</button>
+      <button class="btn btn-outline-warning" onclick="filterProjects('web')">Web</button>
+    </div>
+    <div class="row g-3" id="projectContainer">
+      <div class="col-md-4 project-item android">
+        <div class="card mb-3">
+          <h5>AgriSaarthi</h5>
+          <p>Java, XML, Firebase</p>
+        </div>
+      </div>
+      <div class="col-md-4 project-item web">
+        <div class="card mb-3">
+          <h5>Traveling Website</h5>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+      </div>
+      <div class="col-md-4 project-item web">
+        <div class="card mb-3">
+          <h5>Personal Portfolio</h5>
+          <p>HTML, CSS, Bootstrap</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Nayan Borse | Designed with Bootstrap &amp; 💖</p>
+  </footer>
+
+  <!-- JS: Typing + Filter -->
+  <script>
+    const texts = ["Web Developer", "C Programmer", "Frontend Enthusiast", "Python Developer"];
+    let i = 0, j = 0, current = '', letter = '';
+    (function type() {
+      if (i === texts.length) i = 0;
+      current = texts[i];
+      letter = current.slice(0, ++j);
+      document.querySelector(".typed-text").textContent = letter;
+      if (letter.length === current.length) {
+        j = 0; i++;
+        setTimeout(type, 1500);
+      } else {
+        setTimeout(type, 100);
+      }
+    })();
+
+    function filterProjects(category) {
+      let items = document.querySelectorAll('.project-item');
+      items.forEach(item => {
+        item.style.display = category === 'all' || item.classList.contains(category) ? 'block' : 'none';
+      });
+    }
+  </script>
+
+</body>
+</html>
